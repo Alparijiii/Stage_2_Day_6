@@ -1,0 +1,16 @@
+node_modules/
+prisma/migrations
+prisma/seed.ts
+.env
+/src/generated/prisma
+package-lock.json
+cp.ts
+public/
+/src/uploads/
+/src/controllers/adjust-stock.ts
+/src/controllers/auth-supplier.ts
+/src/controllers/order.ts
+/src/controllers/supplier.ts
+/src/controllers/transaction.ts
+/src/controllers/update-stock.ts
+/src/controllers/user.ts
